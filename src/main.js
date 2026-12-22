@@ -163,7 +163,7 @@ function render() {
         <div class="toolbar">
           <h2>Rezepte</h2>
           <div>
-            <button id="import-button" type="button">Rezept hochladen</button>
+            <button id="import-button" type="button">Rezept ergänzen (lokal)</button>
             <button id="reset-button" type="button" class="secondary">Zurücksetzen</button>
           </div>
         </div>
