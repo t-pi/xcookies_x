@@ -7,8 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-22
+
 ### Changed
 
+- Markdown headings now terminate the preceding hashtag section, preventing recipe instructions and other non-ingredient lists from being parsed as ingredients.
 - GitHub Pages workflow checkout explicitly targets `main`, fetches full history, and uses current Node.js/Actions runtimes.
 - GitHub Pages actions updated to Node 24 releases:
   `configure-pages@v6.0.0`, `upload-pages-artifact@v5.0.1`, and `deploy-pages@v5.0.1`.
@@ -39,5 +42,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Unit normalization, shopping-list rendering, and recipe-title edge cases found during initial development.
 
-[Unreleased]: https://github.com/t-pi/xcookies_x/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/t-pi/xcookies_x/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/t-pi/xcookies_x/releases/tag/v1.0.1
 [1.0.0]: https://github.com/t-pi/xcookies_x/releases/tag/v1.0.0

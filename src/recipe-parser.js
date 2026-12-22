@@ -28,6 +28,12 @@ export function parseRecipe(markdown, fallbackTitle = 'Unbenanntes Rezept') {
   let warnings = [];
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
+    // Markdown headings end the preceding section. A hashtag such as
+    // "#ingredients" is handled below and has no separating space.
+    if (/^#{1,6}\s+\S/.test(line.trim())) {
+      current = null;
+      continue;
+    }
     const hashtag = line.trim().match(/^#([\w-]+)\s*$/);
     if (hashtag) {
       current = { tag: hashtag[1].toLowerCase(), entries: [] };

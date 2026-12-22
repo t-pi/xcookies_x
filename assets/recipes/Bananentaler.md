@@ -27,7 +27,7 @@
 #decoration
 - [ ] Puderzucker: 150 g
 - [ ] Bananenlikör, grün: 3-4 EL
-- [ ] Kokosraspel
+- [ ] Kokosraspel: nach Belieben
 
 # Zubereitung
 1. Bananen und Eigelb pürieren

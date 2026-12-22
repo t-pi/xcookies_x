@@ -119,8 +119,8 @@ The source of truth is `package.json`/`package-lock.json`. When preparing a rele
 also update [CHANGELOG.md](CHANGELOG.md), and tag it:
 
 ```sh
-git tag -a v1.0.0 -m "v1.0.0"
-git push origin v1.0.0
+git tag -a v1.0.1 -m "v1.0.1"
+git push origin v1.0.1
 ```
 
 ## Contributing

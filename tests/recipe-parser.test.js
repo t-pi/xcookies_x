@@ -64,3 +64,19 @@ test('does not use a later section heading as recipe title', () => {
 `, 'Kaffee-Nuss-Guetzli.md');
   assert.equal(recipe.title, 'Kaffee-Nuss-Guetzli');
 });
+
+test('a Markdown heading ends the preceding hashtag section', () => {
+  const recipe = parseRecipe(`# Florentiner-Rezept
+#ingredients
+- [ ] Mehl: 100 g
+
+# Zubereitung
+- Mehl in die Schüssel geben
+- Backen bei 200 °C
+`, 'Florentiner-Rezept.md');
+
+  assert.equal(recipe.sections.length, 1);
+  assert.equal(recipe.sections[0].tag, 'ingredients');
+  assert.deepEqual(recipe.sections[0].entries.map((entry) => entry.name), ['Mehl']);
+  assert.deepEqual(recipe.warnings, []);
+});
