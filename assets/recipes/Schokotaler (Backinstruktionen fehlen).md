@@ -10,6 +10,7 @@
 - [ ] Zitronat, gewürfelt: 50 g
 - [ ] Sultaninen, in Kirsch gebeizt: 70 g 
 - [ ] Mandeln, geschält und gestiftelt: 50 g
+
 # Zubereitung
 - Schokolade im Wasserbad weich werden lassen
 - Ei und Zucker schaumig rühren

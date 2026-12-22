@@ -24,7 +24,7 @@
 - Mehl zum Ausrollen
 
 ## Verzierung
-#ingredients
+#decoration
 - [ ] Puderzucker: 150 g
 - [ ] Bananenlikör, grün: 3-4 EL
 - [ ] Kokosraspel

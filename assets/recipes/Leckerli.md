@@ -17,15 +17,18 @@
 - [ ] Mehl: 75 g
 - [ ] Kakao: 30 g
 - [ ] Lebkuchengewürz: 1 Messerspitze
+
 ## Füllung
 #ingredients
 - [ ] Marzipan: 150 g
 - [ ] Puderzucker: 75 g
 - [ ] Eigelb: 1
+
 ## Sonstiges
 #tools
 - Fett/Backpapier für das Backblech
 - Mehl zum Ausrollen
+
 ## Verzierung
 #decoration
 - [ ] Puderzucker: 300 g

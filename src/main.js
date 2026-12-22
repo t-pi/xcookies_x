@@ -39,6 +39,10 @@ function canonicalName(name) {
   if (/^butter|margarine/i.test(n)) return 'Butter/Margarine';
   if (/^(rohrrohrzucker|rohrohrzucker|rohrzucker)$/i.test(lower)) return 'Rohrzucker';
   if (/^(rum|wasser)$/i.test(lower)) return n === 'Rum' || n === 'Wasser' ? 'Rum/Wasser' : n;
+  if (/^(vanillinzucker|vanillezucker)$/i.test(lower) ||
+      /^vanillinzucker\s*\/\s*vanillezucker$/i.test(lower)) {
+    return 'Vanillezucker';
+  }
   return n;
 }
 

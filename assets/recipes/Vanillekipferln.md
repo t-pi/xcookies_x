@@ -16,10 +16,12 @@
 - [ ] Eigelb: 2
 - [ ] Mehl: 200 g
 - [ ] Mandeln, geschält und gemahlen: 100 g
+
 ## Sonstiges
 #tools
 - Fett/Backpapier für das Backblech
 - Mehl zum Ausrollen
+
 ## Verzierung
 #decoration
 - [ ] Zucker: 1 EL

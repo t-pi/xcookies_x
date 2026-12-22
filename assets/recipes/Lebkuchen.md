@@ -32,10 +32,12 @@
 - [ ] Ei: 1
 - [ ] Pottasche: 1 TL
 - [ ] Rum/Wasser: 2 EL
+
 ## Sonstiges
 #tools
 - [ ] Fett/Backpapier für das Backblech
 - [ ] Mehl zum Ausrollen
+
 ## Verzierung (Optional, braucht es nicht)
 #decoration
 - Puderzucker: 150 g

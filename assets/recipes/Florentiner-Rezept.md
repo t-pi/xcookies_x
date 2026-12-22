@@ -9,6 +9,7 @@
 - [ ] Zucker: 250 g
 - [ ] Vanillezucker: 2 Päckchen
 - [ ] Zimt: 2 MSp
+
 # Zubereitung
 - Schlagsahne im Topf erwärmen
 - 100 g Butter darin zergehen lassen
