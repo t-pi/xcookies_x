@@ -178,7 +178,18 @@ function render() {
       </section>
       <section id="shopping"></section>
     </main>
-    <footer class="app-version">xcookies_x v${escapeHtml(packageInfo.version)}</footer>
+    <footer class="app-footer">
+      <details class="app-information">
+        <summary>Angaben / Datenschutz</summary>
+        <div>
+          <p><strong>Verantwortlich:</strong> T. Pi*<br><strong>E-Mail:</strong> <a href="mailto:t-pi.github@online.de">t-pi.github@online.de</a></p>
+          <p>Diese Seite wird als privates, öffentlich zugängliches Angebot betrieben. Eine weitergehende rechtliche Einordnung (insbesondere für einen kommerziellen oder geschäftsmässigen Betrieb) ist hier nicht vorgenommen.</p>
+          <p>Die Seite wird über GitHub Pages bereitgestellt; GitHub kann dabei technisch bedingte Zugriffsdaten verarbeiten. Diese Anwendung selbst verwendet keine eigene Backend-Datenbank und ist nach aktuellem Stand ohne Analyse-/Tracking-Dienste eingerichtet.</p>
+          <p>Hochgeladene Rezepte und bestimmte Einstellungen werden im Browser über <code>localStorage</code> gespeichert und können über „Zurücksetzen“ bzw. das Löschen der Browserdaten entfernt werden. Personenbezogene oder vertrauliche Daten sollten hier nicht eingegeben werden.</p>
+        </div>
+      </details>
+      <div class="app-version">xcookies_x v${escapeHtml(packageInfo.version)}</div>
+    </footer>
     <dialog id="import-dialog">
       <form method="dialog">
         <h2>Rezept hinzufügen</h2>

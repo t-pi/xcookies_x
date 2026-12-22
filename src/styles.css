@@ -6,7 +6,13 @@ header h1, header p { margin: 0; }
 header p { margin-top: .25rem; opacity: .9; }
 .header-title { display:flex; align-items:center; gap:.65rem; }
 .header-picture { width:52px; height:52px; border-radius:.5rem; object-fit:cover; border:2px solid rgba(255,255,255,.75); }
-.app-version { max-width:1100px; margin:.5rem auto 1.5rem; padding:0 1rem; color:#78716c; font-size:.78rem; text-align:right; }
+.app-footer { max-width:1100px; margin:.5rem auto 1.5rem; padding:0 1rem; color:#78716c; }
+.app-information { font-size:.86rem; }
+.app-information summary { cursor:pointer; color:#292524; }
+.app-information div { margin-top:.5rem; max-width:760px; }
+.app-information p { margin:.4rem 0; line-height:1.45; }
+.app-information a { color:inherit; }
+.app-version { margin-top:.6rem; font-size:.78rem; text-align:right; }
 main { max-width: 1100px; margin: auto; padding: 1rem; display: grid; gap: 1.5rem; }
 .toolbar { display:flex; justify-content:space-between; align-items:center; gap:.5rem; }
 button { border:0; border-radius:.5rem; padding:.65rem .8rem; background:#b42318; color:white; font-weight:700; cursor:pointer; }
@@ -54,7 +60,7 @@ textarea { width:100%; }
 .dialog-actions { display:flex; justify-content:flex-end; gap:.5rem; }
 @media (min-width: 850px) { main { grid-template-columns:minmax(300px,.8fr) 1.2fr; } }
 @media print {
-  header, #recipe-list, .toolbar button, .tag-filter, #reset-button, #import-button, .app-version { display:none !important; }
+  header, #recipe-list, .toolbar button, .tag-filter, #reset-button, #import-button, .app-footer { display:none !important; }
   main { display:none !important; }
   body { background:white; }
   .print-content {

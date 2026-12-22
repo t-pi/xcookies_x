@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Expandable “Angaben / Datenschutz” section with operator/contact details and a short description of GitHub Pages and `localStorage`.
+
 ## [1.0.1] - 2026-12-22
 
 ### Changed
