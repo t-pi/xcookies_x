@@ -1,5 +1,6 @@
 import './styles.css';
 import packageInfo from '../package.json';
+import headerPictureUrl from '../assets/xcookies_pic.jpg';
 import { parseRecipe } from './recipe-parser.js';
 
 const STORAGE_RECIPES = 'xcookies_uploaded_recipes';
@@ -157,7 +158,13 @@ function shoppingItems() {
 function render() {
   const recipes = allRecipes();
   app.innerHTML = `
-    <header><h1>xmas cookies times x</h1><p>Zutaten für Eure Weihnachtsbäckerei sammeln.</p></header>
+    <header>
+      <div class="header-title">
+        <img class="header-picture" src="${headerPictureUrl}" alt="Weihnachtsgebäck">
+        <h1>xmas cookies times x</h1>
+      </div>
+      <p>Zutaten für Eure Weihnachtsbäckerei sammeln.</p>
+    </header>
     <main>
       <section>
         <div class="toolbar">
