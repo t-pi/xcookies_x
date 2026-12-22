@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - GitHub Pages workflow checkout explicitly targets `main`, fetches full history, and uses current Node.js/Actions runtimes.
+- GitHub Pages actions updated to Node 24 releases:
+  `configure-pages@v6.0.0`, `upload-pages-artifact@v5.0.1`, and `deploy-pages@v5.0.1`.
 
 ## [1.0.0] - 2026-12-22
 
