@@ -186,6 +186,7 @@ function render() {
           <p>Diese Seite wird als privates, öffentlich zugängliches Angebot betrieben. Eine weitergehende rechtliche Einordnung (insbesondere für einen kommerziellen oder geschäftsmässigen Betrieb) ist hier nicht vorgenommen.</p>
           <p>Die Seite wird über GitHub Pages bereitgestellt; GitHub kann dabei technisch bedingte Zugriffsdaten verarbeiten. Diese Anwendung selbst verwendet keine eigene Backend-Datenbank und ist nach aktuellem Stand ohne Analyse-/Tracking-Dienste eingerichtet.</p>
           <p>Hochgeladene Rezepte und bestimmte Einstellungen werden im Browser über <code>localStorage</code> gespeichert und können über „Zurücksetzen“ bzw. das Löschen der Browserdaten entfernt werden. Personenbezogene oder vertrauliche Daten sollten hier nicht eingegeben werden.</p>
+          <p>Der Code der Seite sowie das Logo-Bild wurden unter Zuhilfenahme von KI erstellt / Page and logo image are AI-generated.</p>
         </div>
       </details>
       <div class="app-version">xcookies_x v${escapeHtml(packageInfo.version)}</div>
